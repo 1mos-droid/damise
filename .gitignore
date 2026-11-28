@@ -1,0 +1,7 @@
+# private notes, not part of the site
+RECRUITER_REVIEW.md
+# tool caches and logs
+.firebase/
+node_modules/
+*.log
+.DS_Store
